@@ -1,0 +1,2089 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ikhwezi Dental Studio — Confident Smile | Mall of Mthatha</title>
+  <meta name="description" content="Confident Smile — Modern Digital Dental Studio at Mall of Mthatha. Book check-ups, teeth whitening, R26,000 braces specials, same-day pain relief, and cosmetic dental care." />
+  <meta property="og:title" content="Ikhwezi Dental Studio — Confident Smile | Mall of Mthatha" />
+  <meta property="og:description" content="Modern architectural dentistry at Mall of Mthatha, Store #SG5A. Medical Aid & Cash accepted. Book your visit online via WhatsApp with instant calendar sync." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#F9F8F6" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-canvas: #F9F8F6;
+      --bg-surface: #FFFFFF;
+      --bg-surface-soft: #F3F0EA;
+      --ink-primary: #181A1D;
+      --ink-secondary: #50555E;
+      --ink-muted: #6C717A;
+      --gold-start: #C59B48;
+      --gold-mid: #D4AF37;
+      --gold-end: #B28732;
+      --gold-ink: #8C6820;
+      --gold-tint: rgba(197, 155, 72, 0.08);
+      --gold-border: rgba(197, 155, 72, 0.36);
+      --border-hairline: rgba(24, 26, 29, 0.09);
+      --border-glass: rgba(255, 255, 255, 0.72);
+      --shadow-card: 0 12px 32px -14px rgba(24, 26, 29, 0.08);
+      --shadow-gold: 0 10px 24px -10px rgba(197, 155, 72, 0.45);
+      --radius-card: 20px;
+      --radius-inner: 14px;
+      --radius-control: 12px;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-canvas);
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.07) 0%, transparent 48%),
+        radial-gradient(circle at 100% 25%, rgba(197, 155, 72, 0.04) 0%, transparent 38%);
+      color: var(--ink-primary);
+      line-height: 1.55;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      padding-bottom: 84px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold-start);
+      outline-offset: 2px;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Layout Container */
+    .studio-shell {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px 16px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .studio-shell {
+        padding: 32px 24px 48px;
+        gap: 28px;
+      }
+    }
+
+    /* Card Architecture */
+    .surface-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      position: relative;
+    }
+
+    /* Header & Hero */
+    .hero-card {
+      padding: 28px 20px 24px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    @media (min-width: 640px) {
+      .hero-card {
+        padding: 36px 32px 30px;
+      }
+    }
+
+    .logo-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .brand-logo {
+      width: 180px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .brand-fallback {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 0;
+    }
+
+    .brand-fallback-title {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--ink-primary);
+      text-transform: uppercase;
+    }
+
+    .brand-fallback-sub {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--gold-ink);
+    }
+
+    .welcome-line {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--gold-ink);
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5.2vw, 2.75rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      color: var(--ink-primary);
+      text-wrap: balance;
+      max-width: 18ch;
+      margin: 0 auto 12px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--gold-ink);
+    }
+
+    .hero-subtitle {
+      font-size: 0.9375rem;
+      color: var(--ink-secondary);
+      max-width: 52ch;
+      margin: 0 auto 22px;
+      line-height: 1.6;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    /* Buttons */
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 24px;
+      border-radius: var(--radius-control);
+      background: linear-gradient(135deg, var(--gold-start) 0%, var(--gold-mid) 52%, var(--gold-end) 100%);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      letter-spacing: 0.01em;
+      box-shadow: var(--shadow-gold);
+      transition: transform 180ms var(--ease-out), box-shadow 180ms var(--ease-out), filter 180ms var(--ease-out);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.03);
+      box-shadow: 0 14px 28px -10px rgba(197, 155, 72, 0.55);
+    }
+
+    .btn-gold:active {
+      transform: scale(0.985);
+    }
+
+    .btn-charcoal-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 20px;
+      border-radius: var(--radius-control);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      transition: transform 180ms var(--ease-out), border-color 180ms var(--ease-out), background-color 180ms var(--ease-out);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .btn-charcoal-outline:hover {
+      border-color: rgba(24, 26, 29, 0.25);
+      background: var(--bg-surface-soft);
+      transform: translateY(-1px);
+    }
+
+    .btn-charcoal-outline:active {
+      transform: scale(0.985);
+    }
+
+    /* Hero Image Frame */
+    .hero-visual {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-inner);
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+      background: linear-gradient(145deg, #FAF8F4 0%, #EFECE5 100%);
+      margin-bottom: 20px;
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .visual-fallback {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(212, 175, 55, 0.14) 0%, transparent 55%),
+        linear-gradient(135deg, #FCFAF7 0%, #F2EDE3 100%);
+    }
+
+    .visual-fallback.is-visible {
+      display: flex;
+    }
+
+    .fallback-caption {
+      margin-top: 10px;
+      font-family: var(--font-serif);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      letter-spacing: 0.01em;
+    }
+
+    .fallback-sub {
+      font-size: 0.75rem;
+      color: var(--gold-ink);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    /* Studio Quick Facts Strip */
+    .studio-facts {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-hairline);
+      text-align: left;
+    }
+
+    @media (min-width: 600px) {
+      .studio-facts {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+    }
+
+    .fact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.8125rem;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+    }
+
+    .fact-icon {
+      width: 18px;
+      height: 18px;
+      color: var(--gold-ink);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .fact-label {
+      display: block;
+      font-weight: 600;
+      color: var(--ink-primary);
+      margin-bottom: 1px;
+    }
+
+    /* Section Headings */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--ink-primary);
+      text-wrap: balance;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-ink);
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    /* Quick Triage Section */
+    .triage-section {
+      padding: 22px 20px;
+    }
+
+    @media (min-width: 640px) {
+      .triage-section {
+        padding: 24px 28px;
+      }
+    }
+
+    .triage-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 520px) {
+      .triage-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+    }
+
+    .triage-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      min-height: 56px;
+      padding: 12px 16px;
+      border-radius: var(--radius-inner);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      text-align: left;
+      transition: transform 160ms var(--ease-out), border-color 160ms var(--ease-out), background-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+    }
+
+    .triage-btn:hover,
+    .triage-btn.is-active {
+      background: #FFFFFF;
+      border-color: var(--gold-start);
+      box-shadow: 0 8px 20px -12px rgba(197, 155, 72, 0.4);
+      transform: translateY(-1px);
+    }
+
+    .triage-btn:active {
+      transform: scale(0.985);
+    }
+
+    .triage-btn-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .triage-icon-wrap {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--gold-tint);
+      color: var(--gold-ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .triage-goal {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: var(--ink-primary);
+      line-height: 1.25;
+    }
+
+    .triage-path {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .triage-arrow {
+      width: 18px;
+      height: 18px;
+      color: var(--gold-ink);
+      flex-shrink: 0;
+    }
+
+    /* Featured VIP Braces Card */
+    .vip-braces-card {
+      background:
+        radial-gradient(circle at 95% 10%, rgba(212, 175, 55, 0.14) 0%, transparent 55%),
+        linear-gradient(180deg, #FFFFFF 0%, #FCF9F3 100%);
+      border: 1.5px solid var(--gold-start);
+      border-radius: var(--radius-card);
+      padding: 24px 20px;
+      box-shadow: 0 14px 34px -14px rgba(197, 155, 72, 0.25);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .vip-braces-card {
+        padding: 28px 30px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+    }
+
+    .vip-copy {
+      flex: 1;
+    }
+
+    .vip-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 4vw, 2rem);
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    .vip-price {
+      color: var(--gold-ink);
+      white-space: nowrap;
+    }
+
+    .vip-desc {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+      margin-bottom: 10px;
+    }
+
+    .vip-meta {
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .vip-action {
+      flex-shrink: 0;
+    }
+
+    /* Filterable Treatment Catalog */
+    .catalog-header {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tabs-track {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 2px 6px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .tabs-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+      font-size: 0.84375rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), border-color 160ms var(--ease-out), transform 160ms var(--ease-out);
+    }
+
+    .tab-btn:hover {
+      color: var(--ink-primary);
+      border-color: rgba(24, 26, 29, 0.22);
+    }
+
+    .tab-btn.is-active {
+      background: var(--ink-primary);
+      border-color: var(--ink-primary);
+      color: #FFFFFF;
+    }
+
+    .treatments-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 600px) {
+      .treatments-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .treatment-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 200ms var(--ease-out), border-color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+    }
+
+    .treatment-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(197, 155, 72, 0.45);
+    }
+
+    .treatment-card.is-highlighted {
+      border-color: var(--gold-start);
+      box-shadow: 0 0 0 3px rgba(197, 155, 72, 0.2), var(--shadow-card);
+    }
+
+    .treatment-card.is-hidden {
+      display: none;
+    }
+
+    .treatment-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(145deg, #FAF8F4 0%, #EFECE5 100%);
+      border-bottom: 1px solid var(--border-hairline);
+      overflow: hidden;
+    }
+
+    .treatment-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 320ms var(--ease-out);
+    }
+
+    .treatment-card:hover .treatment-media img {
+      transform: scale(1.03);
+    }
+
+    .treatment-body {
+      padding: 18px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .treatment-category {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--gold-ink);
+      margin-bottom: 6px;
+    }
+
+    .treatment-title {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--ink-primary);
+      margin-bottom: 6px;
+      text-wrap: balance;
+    }
+
+    .treatment-desc {
+      font-size: 0.875rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .treatment-cta {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: var(--radius-control);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+      font-size: 0.875rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out);
+    }
+
+    .treatment-card:hover .treatment-cta,
+    .treatment-cta:hover {
+      background: linear-gradient(135deg, var(--gold-start) 0%, var(--gold-mid) 52%, var(--gold-end) 100%);
+      border-color: transparent;
+      color: #FFFFFF;
+    }
+
+    /* Medical Aid & Payment Clarity Strip */
+    .payment-strip {
+      padding: 22px 20px;
+    }
+
+    @media (min-width: 640px) {
+      .payment-strip {
+        padding: 26px 28px;
+      }
+    }
+
+    .payment-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 600px) {
+      .payment-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+    }
+
+    .payment-col {
+      padding-top: 12px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    @media (min-width: 600px) {
+      .payment-col {
+        padding-top: 0;
+        border-top: none;
+        padding-left: 16px;
+        border-left: 1px solid var(--border-hairline);
+      }
+
+      .payment-col:first-child {
+        padding-left: 0;
+        border-left: none;
+      }
+    }
+
+    .payment-heading {
+      font-weight: 700;
+      font-size: 0.9375rem;
+      color: var(--ink-primary);
+      margin-bottom: 4px;
+    }
+
+    .payment-text {
+      font-size: 0.8125rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    /* Location & Direct Contact Card */
+    .location-card {
+      padding: 24px 20px;
+    }
+
+    @media (min-width: 640px) {
+      .location-card {
+        padding: 28px 30px;
+      }
+    }
+
+    .location-details {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .location-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .location-row strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .contact-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 540px) {
+      .contact-actions {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 16px;
+      border-radius: var(--radius-control);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--ink-primary);
+      transition: border-color 160ms var(--ease-out), background-color 160ms var(--ease-out), transform 160ms var(--ease-out);
+      white-space: nowrap;
+    }
+
+    .contact-btn:hover {
+      background: #FFFFFF;
+      border-color: var(--gold-start);
+      transform: translateY(-1px);
+    }
+
+    .contact-btn-wide {
+      grid-column: 1 / -1;
+    }
+
+    /* Footer */
+    .studio-footer {
+      text-align: center;
+      padding: 8px 16px 12px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.02em;
+    }
+
+    /* Sticky Bottom Mobile Action Bar (Compact, under 15% mobile viewport height) */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-hairline);
+      padding: 8px 14px calc(8px + env(safe-area-inset-bottom));
+    }
+
+    .sticky-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .sticky-call {
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: var(--radius-control);
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      font-size: 0.84375rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .sticky-book {
+      min-height: 44px;
+      padding: 10px 16px;
+      width: 100%;
+      font-size: 0.875rem;
+    }
+
+    /* Booking & Calendar Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(24, 26, 29, 0.56);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 220ms var(--ease-out);
+    }
+
+    @media (min-width: 640px) {
+      .modal-backdrop {
+        align-items: center;
+        padding: 20px;
+      }
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 540px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border-radius: 24px 24px 0 0;
+      border: 1px solid var(--border-hairline);
+      box-shadow: 0 24px 60px -16px rgba(24, 26, 29, 0.35);
+      padding: 14px 20px calc(24px + env(safe-area-inset-bottom));
+      transform: translateY(28px);
+      transition: transform 240ms var(--ease-out);
+    }
+
+    @media (min-width: 640px) {
+      .modal-sheet {
+        border-radius: 24px;
+        padding: 24px 28px 28px;
+        transform: translateY(14px) scale(0.985);
+      }
+    }
+
+    .modal-backdrop.is-open .modal-sheet {
+      transform: translateY(0) scale(1);
+    }
+
+    .sheet-handle {
+      width: 40px;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(24, 26, 29, 0.16);
+      margin: 0 auto 14px;
+    }
+
+    @media (min-width: 640px) {
+      .sheet-handle {
+        display: none;
+      }
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-hairline);
+      margin-bottom: 18px;
+    }
+
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--ink-primary);
+    }
+
+    .modal-subtitle {
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    .modal-close {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-secondary);
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      flex-shrink: 0;
+      transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+    }
+
+    .modal-close:hover {
+      background: var(--bg-surface-soft);
+      color: var(--ink-primary);
+    }
+
+    .form-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      margin-bottom: 6px;
+    }
+
+    .field-input,
+    .field-select,
+    .field-textarea {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 14px;
+      border-radius: var(--radius-control);
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-size: 0.9375rem;
+      transition: border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+    }
+
+    .field-input:focus,
+    .field-select:focus,
+    .field-textarea:focus {
+      outline: none;
+      background: #FFFFFF;
+      border-color: var(--gold-start);
+      box-shadow: 0 0 0 3px rgba(197, 155, 72, 0.14);
+    }
+
+    .field-textarea {
+      min-height: 76px;
+      resize: vertical;
+    }
+
+    .segmented-group {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .time-group {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 480px) {
+      .time-group {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .toggle-pill {
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: var(--radius-control);
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-canvas);
+      color: var(--ink-secondary);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-align: center;
+      transition: all 160ms var(--ease-out);
+      line-height: 1.25;
+    }
+
+    .toggle-pill:hover {
+      border-color: rgba(24, 26, 29, 0.24);
+      color: var(--ink-primary);
+    }
+
+    .toggle-pill.is-selected {
+      background: var(--ink-primary);
+      border-color: var(--ink-primary);
+      color: #FFFFFF;
+    }
+
+    .toggle-pill span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      opacity: 0.82;
+      margin-top: 2px;
+    }
+
+    .form-feedback {
+      font-size: 0.8125rem;
+      padding: 10px 12px;
+      border-radius: 10px;
+      display: none;
+      line-height: 1.45;
+    }
+
+    .form-feedback.is-error {
+      display: block;
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #991B1B;
+    }
+
+    .form-feedback.is-success {
+      display: block;
+      background: #F7F3EA;
+      border: 1px solid var(--gold-border);
+      color: var(--ink-primary);
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .modal-actions .btn-gold,
+    .modal-actions .btn-charcoal-outline {
+      width: 100%;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="studio-shell">
+    <!-- 1. Header & Hero -->
+    <header class="surface-card hero-card">
+      <div class="logo-stage" id="logoStage">
+        <img
+          src="./logo.png"
+          alt="Ikhwezi Dental Studio"
+          class="brand-logo"
+          referrerpolicy="no-referrer"
+          onerror="handleLogoFallback(this)"
+        />
+      </div>
+
+      <p class="welcome-line">Wamkelekile &bull; Modern Dentistry at Mall of Mthatha</p>
+
+      <h1 class="hero-title">Architectural Dentistry for a <em>Confident Smile</em></h1>
+
+      <p class="hero-subtitle">
+        Clinical precision, calm comfort, and transparent treatment planning in the heart of Mthatha. From gentle preventative check-ups to orthodontics and bespoke smile design.
+      </p>
+
+      <div class="hero-actions">
+        <button type="button" class="btn-gold" onclick="openBookingModal('Comprehensive Oral Exam & Digital X-Rays')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          Book Appointment
+        </button>
+        <a href="tel:+27732596880" class="btn-charcoal-outline tabular">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          073 259 6880
+        </a>
+      </div>
+
+      <div class="hero-visual">
+        <img
+          src="./hero.jpg"
+          alt="Ikhwezi Dental Studio minimalist interior at Mall of Mthatha"
+          referrerpolicy="no-referrer"
+          onerror="showFallbackVisual(this)"
+        />
+        <div class="visual-fallback" aria-hidden="true">
+          <svg width="88" height="64" viewBox="0 0 88 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="8" width="76" height="48" rx="10" stroke="#C59B48" stroke-width="1.5" stroke-dasharray="3 3" />
+            <path d="M28 24C28 19.5 32 16 36.5 16C39.5 16 42 17.8 44 19.5C46 17.8 48.5 16 51.5 16C56 16 60 19.5 60 24C60 32 54.5 41 51.5 47C50 49.5 47.5 48 46.5 44C45.7 41 44.8 39 44 39C43.2 39 42.3 41 41.5 44C40.5 48 38 49.5 36.5 47C33.5 41 28 32 28 24Z" stroke="#C59B48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="64" cy="20" r="4" stroke="#B28732" stroke-width="1.5" />
+            <line x1="61.5" y1="23.5" x2="54" y2="35" stroke="#B28732" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <span class="fallback-caption">Ikhwezi Dental Studio Suite</span>
+          <span class="fallback-sub">Mall of Mthatha &bull; Store #SG5A</span>
+        </div>
+      </div>
+
+      <div class="studio-facts">
+        <div class="fact-item">
+          <svg class="fact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <div>
+            <span class="fact-label">Store #SG5A</span>
+            Between Bogart &amp; Hard Hats
+          </div>
+        </div>
+
+        <div class="fact-item">
+          <svg class="fact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <div class="tabular">
+            <span class="fact-label">Clinic Hours</span>
+            Mon–Fri 08:00–17:00 &middot; Sat 08:00–13:00
+          </div>
+        </div>
+
+        <div class="fact-item">
+          <svg class="fact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+            <line x1="2" y1="10" x2="22" y2="10"></line>
+          </svg>
+          <div>
+            <span class="fact-label">Flexible Settlement</span>
+            Medical Aid &amp; Cash Accepted
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. Interactive Quick-Triage Bar -->
+    <section class="surface-card triage-section" aria-labelledby="triage-heading">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Guided Care Selector</span>
+          <h2 class="section-title" id="triage-heading">What brings you in today?</h2>
+        </div>
+      </div>
+
+      <div class="triage-grid">
+        <button type="button" class="triage-btn" data-triage="pain" onclick="selectTriage(this, 'card-pain', 'Same-Day Pain Relief & Tooth-Colored Fillings')">
+          <span class="triage-btn-left">
+            <span class="triage-icon-wrap" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <line x1="12" y1="8" x2="12" y2="16"></line>
+                <line x1="8" y1="12" x2="16" y2="12"></line>
+              </svg>
+            </span>
+            <span>
+              <span class="triage-goal">I have tooth pain</span>
+              <span class="triage-path">Same-Day Pain Relief &amp; Fillings</span>
+            </span>
+          </span>
+          <svg class="triage-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <button type="button" class="triage-btn" data-triage="whitening" onclick="selectTriage(this, 'card-whitening', 'Airflow Scale, Polish & Laser Whitening')">
+          <span class="triage-btn-left">
+            <span class="triage-icon-wrap" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6l-5 3.6 1.9-5.8L4 8.8h6.1z"></path>
+              </svg>
+            </span>
+            <span>
+              <span class="triage-goal">I want whiter teeth</span>
+              <span class="triage-path">Airflow Polish &amp; Laser Whitening</span>
+            </span>
+          </span>
+          <svg class="triage-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <button type="button" class="triage-btn" data-triage="braces" onclick="selectTriage(this, 'card-braces', 'Orthodontic Braces & Clear Aligners (R26,000 Special)', 'Cash / Instalment')">
+          <span class="triage-btn-left">
+            <span class="triage-icon-wrap" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="8" width="5" height="8" rx="1.5"></rect>
+                <rect x="9.5" y="8" width="5" height="8" rx="1.5"></rect>
+                <rect x="16" y="8" width="5" height="8" rx="1.5"></rect>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+              </svg>
+            </span>
+            <span>
+              <span class="triage-goal">I'm interested in Braces</span>
+              <span class="triage-path">R26,000 Opening Special &bull; 24 Months</span>
+            </span>
+          </span>
+          <svg class="triage-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <button type="button" class="triage-btn" data-triage="checkup" onclick="selectTriage(this, 'card-checkup', 'Comprehensive Oral Exam & Digital X-Rays')">
+          <span class="triage-btn-left">
+            <span class="triage-icon-wrap" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </span>
+            <span>
+              <span class="triage-goal">Routine Check-Up</span>
+              <span class="triage-path">Oral Exam &amp; Digital X-Rays</span>
+            </span>
+          </span>
+          <svg class="triage-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. Featured VIP Opening Braces Special -->
+    <section class="vip-braces-card" aria-labelledby="vip-braces-title">
+      <div class="vip-copy">
+        <span class="section-kicker">Signature Orthodontic Offer</span>
+        <h2 class="vip-title tabular" id="vip-braces-title">
+          Opening Braces Special: <span class="vip-price">R26,000</span>
+        </h2>
+        <p class="vip-desc">
+          Includes Full Consultation, Digital X-Rays &amp; 24-Month Flexible Payment Plan
+        </p>
+        <p class="vip-meta tabular">
+          Comprehensive Fixed Orthodontics &middot; Structured Monthly Instalments
+        </p>
+      </div>
+      <div class="vip-action">
+        <button
+          type="button"
+          class="btn-gold"
+          onclick="openBookingModal('Orthodontic Braces & Clear Aligners (R26,000 Special)', 'Cash / Instalment')"
+        >
+          Claim Braces Consultation
+        </button>
+      </div>
+    </section>
+
+    <!-- 4. Filterable Treatment Catalog -->
+    <section aria-labelledby="catalog-heading">
+      <div class="catalog-header">
+        <div>
+          <span class="section-kicker">Clinical &amp; Aesthetic Menu</span>
+          <h2 class="section-title" id="catalog-heading">Tailored Dental Treatments</h2>
+        </div>
+
+        <div class="tabs-track" role="tablist" aria-label="Filter treatments by category">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" onclick="filterTreatments('all', this)">
+            All Care
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="filterTreatments('preventative', this)">
+            Preventative &amp; Check-Ups
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="filterTreatments('whitening', this)">
+            Teeth Whitening
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="filterTreatments('braces', this)">
+            Braces &amp; Aligners
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="filterTreatments('cosmetic', this)">
+            Smile Makeovers &amp; Grills
+          </button>
+        </div>
+      </div>
+
+      <div class="treatments-list" id="treatmentsList">
+        <!-- Treatment 1: Check-up -->
+        <article class="treatment-card" id="card-checkup" data-categories="preventative">
+          <div class="treatment-media">
+            <img
+              src="./checkup.jpg"
+              alt="Comprehensive Oral Exam and Digital X-Rays at Ikhwezi Dental Studio"
+              referrerpolicy="no-referrer"
+              onerror="showFallbackVisual(this)"
+            />
+            <div class="visual-fallback" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                <rect x="8" y="10" width="48" height="44" rx="8" stroke="#C59B48" stroke-width="1.6" />
+                <path d="M22 24C22 20.5 25 18 28.5 18C30.5 18 31.5 19 32 20C32.5 19 33.5 18 35.5 18C39 18 42 20.5 42 24C42 30 38 37 36 42C35 44 33.5 43 33 40C32.5 38 32 37 32 37C32 37 31.5 38 31 40C30.5 43 29 44 28 42C26 37 22 30 22 24Z" stroke="#C59B48" stroke-width="1.8" />
+                <line x1="14" y1="48" x2="50" y2="48" stroke="#B28732" stroke-width="1.3" stroke-dasharray="2 3" />
+              </svg>
+              <span class="fallback-caption">Digital Diagnostics</span>
+            </div>
+          </div>
+          <div class="treatment-body">
+            <span class="treatment-category">Preventative &amp; Check-Ups</span>
+            <h3 class="treatment-title">Comprehensive Oral Exam &amp; Digital X-Rays</h3>
+            <p class="treatment-desc">Gentle check-up &amp; personalized care plan</p>
+            <button type="button" class="treatment-cta" onclick="openBookingModal('Comprehensive Oral Exam & Digital X-Rays')">
+              Book Exam &amp; X-Rays
+            </button>
+          </div>
+        </article>
+
+        <!-- Treatment 2: Whitening -->
+        <article class="treatment-card" id="card-whitening" data-categories="whitening preventative">
+          <div class="treatment-media">
+            <img
+              src="./whitening.jpg"
+              alt="Airflow Scale, Polish and Laser Whitening"
+              referrerpolicy="no-referrer"
+              onerror="showFallbackVisual(this)"
+            />
+            <div class="visual-fallback" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                <path d="M32 10L35.8 23.2L49 27L35.8 30.8L32 44L28.2 30.8L15 27L28.2 23.2L32 10Z" stroke="#C59B48" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M48 40L49.7 45.3L55 47L49.7 48.7L48 54L46.3 48.7L41 47L46.3 45.3L48 40Z" stroke="#B28732" stroke-width="1.5" stroke-linejoin="round" />
+                <circle cx="17" cy="45" r="3" stroke="#C59B48" stroke-width="1.5" />
+              </svg>
+              <span class="fallback-caption">Airflow &amp; Laser Whitening</span>
+            </div>
+          </div>
+          <div class="treatment-body">
+            <span class="treatment-category">Teeth Whitening</span>
+            <h3 class="treatment-title">Airflow Scale, Polish &amp; Laser Whitening</h3>
+            <p class="treatment-desc">Deep stain removal &amp; radiant smile brightening</p>
+            <button type="button" class="treatment-cta" onclick="openBookingModal('Airflow Scale, Polish & Laser Whitening')">
+              Book Whitening Session
+            </button>
+          </div>
+        </article>
+
+        <!-- Treatment 3: Braces -->
+        <article class="treatment-card" id="card-braces" data-categories="braces">
+          <div class="treatment-media">
+            <img
+              src="./braces.jpg"
+              alt="Orthodontic Braces and Clear Aligners"
+              referrerpolicy="no-referrer"
+              onerror="showFallbackVisual(this)"
+            />
+            <div class="visual-fallback" aria-hidden="true">
+              <svg width="64" height="56" viewBox="0 0 72 56" fill="none">
+                <path d="M10 30C22 36 50 36 62 30" stroke="#B28732" stroke-width="1.6" stroke-linecap="round" />
+                <rect x="14" y="24" width="10" height="12" rx="2.5" stroke="#C59B48" stroke-width="1.7" fill="#FFFFFF" />
+                <rect x="31" y="25" width="10" height="12" rx="2.5" stroke="#C59B48" stroke-width="1.7" fill="#FFFFFF" />
+                <rect x="48" y="24" width="10" height="12" rx="2.5" stroke="#C59B48" stroke-width="1.7" fill="#FFFFFF" />
+                <circle cx="19" cy="30" r="1.5" fill="#C59B48" />
+                <circle cx="36" cy="31" r="1.5" fill="#C59B48" />
+                <circle cx="53" cy="30" r="1.5" fill="#C59B48" />
+              </svg>
+              <span class="fallback-caption">Orthodontic Alignment</span>
+            </div>
+          </div>
+          <div class="treatment-body">
+            <span class="treatment-category">Braces &amp; Aligners</span>
+            <h3 class="treatment-title">Orthodontic Braces &amp; Clear Aligners</h3>
+            <p class="treatment-desc tabular">R26,000 Special &bull; 24-month flexible instalments</p>
+            <button type="button" class="treatment-cta" onclick="openBookingModal('Orthodontic Braces & Clear Aligners (R26,000 Special)', 'Cash / Instalment')">
+              Claim Braces Consult
+            </button>
+          </div>
+        </article>
+
+        <!-- Treatment 4: Same-Day Pain Relief -->
+        <article class="treatment-card" id="card-pain" data-categories="preventative">
+          <div class="treatment-media">
+            <img
+              src="./relief.jpg"
+              alt="Same-Day Pain Relief and Tooth-Colored Fillings"
+              referrerpolicy="no-referrer"
+              onerror="showFallbackVisual(this)"
+            />
+            <div class="visual-fallback" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                <path d="M32 10L50 18V31C50 42.5 42.2 51.2 32 54C21.8 51.2 14 42.5 14 31V18L32 10Z" stroke="#C59B48" stroke-width="1.8" stroke-linejoin="round" />
+                <line x1="32" y1="24" x2="32" y2="38" stroke="#B28732" stroke-width="2" stroke-linecap="round" />
+                <line x1="25" y1="31" x2="39" y2="31" stroke="#B28732" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <span class="fallback-caption">Same-Day Urgent Care</span>
+            </div>
+          </div>
+          <div class="treatment-body">
+            <span class="treatment-category">Urgent &amp; Restorative Care</span>
+            <h3 class="treatment-title">Same-Day Pain Relief &amp; Tooth-Colored Fillings</h3>
+            <p class="treatment-desc">Emergency dental care, extractions &amp; root canals</p>
+            <button type="button" class="treatment-cta" onclick="openBookingModal('Same-Day Pain Relief & Tooth-Colored Fillings')">
+              Book Urgent Relief
+            </button>
+          </div>
+        </article>
+
+        <!-- Treatment 5: Cosmetic / Veneers / Grills -->
+        <article class="treatment-card" id="card-cosmetic" data-categories="cosmetic">
+          <div class="treatment-media">
+            <img
+              src="./cosmetic.jpg"
+              alt="Porcelain Veneers, Crowns and Custom Dental Grills"
+              referrerpolicy="no-referrer"
+              onerror="showFallbackVisual(this)"
+            />
+            <div class="visual-fallback" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 64 64" fill="none">
+                <path d="M14 42L19 20L32 30L45 20L50 42H14Z" stroke="#C59B48" stroke-width="1.8" stroke-linejoin="round" />
+                <circle cx="19" cy="17" r="2.2" fill="#C59B48" />
+                <circle cx="32" cy="13" r="2.5" fill="#D4AF37" />
+                <circle cx="45" cy="17" r="2.2" fill="#C59B48" />
+                <line x1="14" y1="48" x2="50" y2="48" stroke="#B28732" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+              <span class="fallback-caption">Aesthetic Restorations</span>
+            </div>
+          </div>
+          <div class="treatment-body">
+            <span class="treatment-category">Smile Makeovers &amp; Grills</span>
+            <h3 class="treatment-title">Porcelain Veneers, Crowns &amp; Custom Dental Grills</h3>
+            <p class="treatment-desc">Bespoke aesthetic restorations &amp; prosthetics</p>
+            <button type="button" class="treatment-cta" onclick="openBookingModal('Porcelain Veneers, Crowns & Custom Dental Grills')">
+              Book Smile Consultation
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Medical Aid & Payment Clarity Strip -->
+    <section class="surface-card payment-strip" aria-labelledby="payment-heading">
+      <span class="section-kicker">Transparent Billing</span>
+      <h2 class="section-title" id="payment-heading">Medical Aid &amp; Payment Clarity</h2>
+
+      <div class="payment-grid">
+        <div class="payment-col">
+          <h3 class="payment-heading">All Major Medical Aids Accepted</h3>
+          <p class="payment-text">Discovery Health, Bonitas, GEMS, Momentum, Medshield &amp; registered schemes processed directly.</p>
+        </div>
+        <div class="payment-col">
+          <h3 class="payment-heading">Transparent Cash Rates</h3>
+          <p class="payment-text">Clear, itemised treatment plans shared upfront before any clinical procedure begins.</p>
+        </div>
+        <div class="payment-col">
+          <h3 class="payment-heading">24-Month Braces Instalments</h3>
+          <p class="payment-text tabular">Spread your R26,000 Opening Braces Special across flexible monthly payments.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Studio Location & Direct Call -->
+    <section class="surface-card location-card" aria-labelledby="location-heading">
+      <span class="section-kicker">Visit the Studio</span>
+      <h2 class="section-title" id="location-heading">Mall of Mthatha</h2>
+
+      <div class="location-details" style="margin-top: 14px;">
+        <div class="location-row">
+          <svg class="fact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <div>
+            <strong>Store #SG5A, 33 Errol Spring Ave, Mall of Mthatha</strong><br />
+            Passage between Bogart &amp; Hard Hats, near Woolworths &amp; Vodacom, across from Edge Gym.
+          </div>
+        </div>
+
+        <div class="location-row">
+          <svg class="fact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <div class="tabular">
+            <strong>Mon–Fri:</strong> 08:00–17:00 &middot; <strong>Saturday:</strong> 08:00–13:00
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-actions">
+        <a href="tel:+27732596880" class="contact-btn tabular">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8C6820" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          Call 073 259 6880
+        </a>
+        <a href="tel:+27732596886" class="contact-btn tabular">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8C6820" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          Call 073 259 6886
+        </a>
+        <a href="https://maps.google.com/?q=Mall+of+Mthatha+33+Errol+Spring+Ave" target="_blank" rel="noopener noreferrer" class="contact-btn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8C6820" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+          Directions to Mall of Mthatha
+        </a>
+        <a href="https://instagram.com/ikhwezidentalstudio" target="_blank" rel="noopener noreferrer" class="contact-btn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8C6820" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          @ikhwezidentalstudio
+        </a>
+      </div>
+    </section>
+
+    <footer class="studio-footer">
+      Designed by CapsTech Studio 065 616 7588
+    </footer>
+  </main>
+
+  <!-- Sticky Bottom Thumb Bar -->
+  <div class="sticky-bar" role="region" aria-label="Quick studio actions">
+    <div class="sticky-inner">
+      <a href="tel:+27732596880" class="sticky-call tabular">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8C6820" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        073 259 6880
+      </a>
+      <button type="button" class="btn-gold sticky-book" onclick="openBookingModal('Comprehensive Oral Exam & Digital X-Rays')">
+        Book Appointment
+      </button>
+    </div>
+  </div>
+
+  <!-- Smart Appointment & Calendar Sync Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-sheet" onclick="event.stopPropagation()">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="modalTitle">Reserve Your Appointment</h2>
+          <p class="modal-subtitle">Ikhwezi Dental Studio &bull; Store #SG5A, Mall of Mthatha</p>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close booking modal" onclick="closeBookingModal()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form class="form-stack" id="bookingForm" onsubmit="return false;">
+        <div>
+          <label class="field-label" for="treatmentSelect">Treatment</label>
+          <select class="field-select" id="treatmentSelect">
+            <option value="Comprehensive Oral Exam & Digital X-Rays">Comprehensive Oral Exam &amp; Digital X-Rays</option>
+            <option value="Airflow Scale, Polish & Laser Whitening">Airflow Scale, Polish &amp; Laser Whitening</option>
+            <option value="Orthodontic Braces & Clear Aligners (R26,000 Special)">Orthodontic Braces &amp; Clear Aligners (R26,000 Special)</option>
+            <option value="Same-Day Pain Relief & Tooth-Colored Fillings">Same-Day Pain Relief &amp; Tooth-Colored Fillings</option>
+            <option value="Porcelain Veneers, Crowns & Custom Dental Grills">Porcelain Veneers, Crowns &amp; Custom Dental Grills</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="field-label">Payment Type</span>
+          <div class="segmented-group" role="group" aria-label="Select payment type">
+            <button type="button" class="toggle-pill is-selected" data-payment="Medical Aid" onclick="setPaymentType(this)">
+              Medical Aid
+            </button>
+            <button type="button" class="toggle-pill" data-payment="Cash / Instalment" onclick="setPaymentType(this)">
+              Cash / Instalment
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label" for="preferredDate">Preferred Date</label>
+          <input type="date" class="field-input tabular" id="preferredDate" required />
+        </div>
+
+        <div>
+          <span class="field-label">Preferred Time Window</span>
+          <div class="time-group" role="group" aria-label="Select preferred time window">
+            <button type="button" class="toggle-pill is-selected" data-time="Morning 08:00–12:00" onclick="setTimeWindow(this)">
+              Morning
+              <span class="tabular">08:00–12:00</span>
+            </button>
+            <button type="button" class="toggle-pill" data-time="Afternoon 12:00–17:00" onclick="setTimeWindow(this)">
+              Afternoon
+              <span class="tabular">12:00–17:00</span>
+            </button>
+            <button type="button" class="toggle-pill" data-time="Saturday 08:00–13:00" onclick="setTimeWindow(this)">
+              Saturday
+              <span class="tabular">08:00–13:00</span>
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label" for="patientName">Patient Full Name</label>
+          <input
+            type="text"
+            class="field-input"
+            id="patientName"
+            placeholder="e.g. Luyanda Mbeki"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div>
+          <label class="field-label" for="patientNote">Optional Note (Medical Aid name or tooth concern)</label>
+          <textarea
+            class="field-textarea"
+            id="patientNote"
+            placeholder="Share your medical aid provider, sensitive area, or preferred call-back time"
+          ></textarea>
+        </div>
+
+        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-gold" onclick="confirmWhatsAppBooking()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            Confirm Booking on WhatsApp
+          </button>
+
+          <button type="button" class="btn-charcoal-outline" onclick="downloadCalendarReminder()">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+              <line x1="12" y1="14" x2="12" y2="18"></line>
+              <line x1="10" y1="16" x2="14" y2="16"></line>
+            </svg>
+            Save Reminder to Calendar
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const bookingState = {
+      paymentType: 'Medical Aid',
+      timeWindow: 'Morning 08:00–12:00'
+    };
+
+    function handleLogoFallback(imgElement) {
+      const stage = document.getElementById('logoStage');
+      if (!stage) return;
+      imgElement.remove();
+      stage.innerHTML = `
+        <div class="brand-fallback" aria-label="Ikhwezi Dental Studio — Confident Smile">
+          <svg width="78" height="68" viewBox="0 0 88 76" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="ikhweziGold" x1="12" y1="8" x2="76" y2="64" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4AF37" />
+                <stop offset="50%" stop-color="#C59B48" />
+                <stop offset="100%" stop-color="#B28732" />
+              </linearGradient>
+            </defs>
+            <path d="M58 14C55 10.5 49.5 11.5 44 15C38.5 11.5 31 7 25 10C18.5 13.5 18 23 22 33C25.5 42 28.5 57 33 58C37 59 38.5 43 44 43C49.5 43 51.5 60 56 59C60.5 58 63 49 67.5 36" stroke="url(#ikhweziGold)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="71" cy="21" r="7.5" stroke="url(#ikhweziGold)" stroke-width="2.6" fill="#FFFFFF" />
+            <line x1="67.5" y1="28" x2="57.5" y2="57" stroke="url(#ikhweziGold)" stroke-width="2.8" stroke-linecap="round" />
+            <path d="M54 20L55.3 23.7L59 25L55.3 26.3L54 30L52.7 26.3L49 25L52.7 23.7L54 20Z" fill="url(#ikhweziGold)" />
+          </svg>
+          <span class="brand-fallback-title">IKHWEZI DENTAL STUDIO</span>
+          <span class="brand-fallback-sub">Confident Smile</span>
+        </div>
+      `;
+    }
+
+    function showFallbackVisual(imgElement) {
+      imgElement.style.display = 'none';
+      const fallback = imgElement.nextElementSibling;
+      if (fallback && fallback.classList.contains('visual-fallback')) {
+        fallback.classList.add('is-visible');
+      }
+    }
+
+    function filterTreatments(category, tabButton) {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('is-active');
+        btn.setAttribute('aria-selected', 'false');
+      });
+      if (tabButton) {
+        tabButton.classList.add('is-active');
+        tabButton.setAttribute('aria-selected', 'true');
+      }
+
+      document.querySelectorAll('.treatment-card').forEach(card => {
+        const categories = (card.getAttribute('data-categories') || '').split(' ');
+        if (category === 'all' || categories.includes(category)) {
+          card.classList.remove('is-hidden');
+        } else {
+          card.classList.add('is-hidden');
+        }
+      });
+    }
+
+    function selectTriage(button, cardId, treatmentName, preferredPayment) {
+      document.querySelectorAll('.triage-btn').forEach(btn => btn.classList.remove('is-active'));
+      button.classList.add('is-active');
+
+      const allTab = document.querySelector('.tab-btn');
+      filterTreatments('all', allTab);
+
+      document.querySelectorAll('.treatment-card').forEach(card => card.classList.remove('is-highlighted'));
+      const targetCard = document.getElementById(cardId);
+      if (targetCard) {
+        targetCard.classList.add('is-highlighted');
+        targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      setTimeout(() => {
+        openBookingModal(treatmentName, preferredPayment);
+      }, 220);
+    }
+
+    function getDefaultClinicDate() {
+      const date = new Date();
+      date.setDate(date.getDate() + 1);
+      if (date.getDay() === 0) {
+        date.setDate(date.getDate() + 1);
+      }
+      const year = date.getFullYear();
+      const month = String(date.getMonth() + 1).padStart(2, '0');
+      const day = String(date.getDate()).padStart(2, '0');
+      return `${year}-${month}-${day}`;
+    }
+
+    function setPaymentType(button) {
+      document.querySelectorAll('[data-payment]').forEach(btn => btn.classList.remove('is-selected'));
+      button.classList.add('is-selected');
+      bookingState.paymentType = button.getAttribute('data-payment');
+    }
+
+    function setTimeWindow(button) {
+      document.querySelectorAll('[data-time]').forEach(btn => btn.classList.remove('is-selected'));
+      button.classList.add('is-selected');
+      bookingState.timeWindow = button.getAttribute('data-time');
+    }
+
+    function clearFormFeedback() {
+      const feedback = document.getElementById('formFeedback');
+      feedback.className = 'form-feedback';
+      feedback.textContent = '';
+    }
+
+    function showFormFeedback(message, type) {
+      const feedback = document.getElementById('formFeedback');
+      feedback.className = `form-feedback is-${type}`;
+      feedback.innerHTML = message;
+    }
+
+    function openBookingModal(treatmentName, preferredPayment) {
+      const modal = document.getElementById('bookingModal');
+      const select = document.getElementById('treatmentSelect');
+      const dateInput = document.getElementById('preferredDate');
+
+      if (treatmentName) {
+        for (let i = 0; i < select.options.length; i++) {
+          if (select.options[i].value === treatmentName) {
+            select.selectedIndex = i;
+            break;
+          }
+        }
+      }
+
+      if (preferredPayment) {
+        const payBtn = document.querySelector(`[data-payment="${preferredPayment}"]`);
+        if (payBtn) setPaymentType(payBtn);
+      }
+
+      const todayStr = new Date().toISOString().split('T')[0];
+      dateInput.min = todayStr;
+      if (!dateInput.value) {
+        dateInput.value = getDefaultClinicDate();
+      }
+      syncTimeWindowWithDate(dateInput.value);
+
+      clearFormFeedback();
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+
+      setTimeout(() => {
+        document.getElementById('patientName').focus();
+      }, 180);
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById('bookingModal');
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function syncTimeWindowWithDate(dateStr) {
+      if (!dateStr) return;
+      const parts = dateStr.split('-').map(Number);
+      const localDate = new Date(parts[0], parts[1] - 1, parts[2]);
+      if (localDate.getDay() === 6) {
+        const satBtn = document.querySelector('[data-time="Saturday 08:00–13:00"]');
+        if (satBtn) setTimeWindow(satBtn);
+      } else if (bookingState.timeWindow === 'Saturday 08:00–13:00') {
+        const morningBtn = document.querySelector('[data-time="Morning 08:00–12:00"]');
+        if (morningBtn) setTimeWindow(morningBtn);
+      }
+    }
+
+    document.getElementById('preferredDate').addEventListener('change', function () {
+      syncTimeWindowWithDate(this.value);
+    });
+
+    document.getElementById('bookingModal').addEventListener('click', function (e) {
+      if (e.target === this) {
+        closeBookingModal();
+      }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeBookingModal();
+      }
+    });
+
+    function formatDisplayDate(dateStr) {
+      if (!dateStr) return '';
+      const parts = dateStr.split('-').map(Number);
+      const d = new Date(parts[0], parts[1] - 1, parts[2]);
+      return d.toLocaleDateString('en-ZA', {
+        weekday: 'short',
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric'
+      });
+    }
+
+    function validateBookingInputs() {
+      const patientName = document.getElementById('patientName').value.trim();
+      const preferredDate = document.getElementById('preferredDate').value;
+      const treatment = document.getElementById('treatmentSelect').value;
+      const note = document.getElementById('patientNote').value.trim();
+
+      if (!patientName) {
+        showFormFeedback('Please enter your full name so reception can reserve your slot.', 'error');
+        document.getElementById('patientName').focus();
+        return null;
+      }
+
+      if (!preferredDate) {
+        showFormFeedback('Please choose your preferred appointment date.', 'error');
+        document.getElementById('preferredDate').focus();
+        return null;
+      }
+
+      const parts = preferredDate.split('-').map(Number);
+      const chosenDay = new Date(parts[0], parts[1] - 1, parts[2]).getDay();
+      if (chosenDay === 0) {
+        showFormFeedback('Our Mall of Mthatha studio is closed on Sundays. Please choose Monday–Saturday.', 'error');
+        document.getElementById('preferredDate').focus();
+        return null;
+      }
+
+      return {
+        patientName,
+        preferredDate,
+        formattedDate: formatDisplayDate(preferredDate),
+        treatment,
+        paymentType: bookingState.paymentType,
+        timeWindow: bookingState.timeWindow,
+        note
+      };
+    }
+
+    function confirmWhatsAppBooking() {
+      const data = validateBookingInputs();
+      if (!data) return;
+
+      const lines = [
+        'Hello Ikhwezi Dental Studio,',
+        'I would like to book an appointment:',
+        `• Patient: ${data.patientName}`,
+        `• Treatment: ${data.treatment}`,
+        `• Payment: ${data.paymentType}`,
+        `• Preferred Date: ${data.formattedDate}`,
+        `• Time Window: ${data.timeWindow}`
+      ];
+
+      if (data.note) {
+        lines.push(`• Note: ${data.note}`);
+      }
+
+      lines.push('', 'Location: Store #SG5A, Mall of Mthatha');
+
+      const message = encodeURIComponent(lines.join('\n'));
+      const whatsappUrl = `https://wa.me/27732596880?text=${message}`;
+
+      showFormFeedback(
+        `Booking summary ready for <strong>${escapeHtml(data.patientName)}</strong>. <a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; font-weight: 600; color: #8C6820;">Open WhatsApp Reception</a>`,
+        'success'
+      );
+
+      const waLink = document.createElement('a');
+      waLink.href = whatsappUrl;
+      waLink.target = '_blank';
+      waLink.rel = 'noopener noreferrer';
+      document.body.appendChild(waLink);
+      waLink.click();
+      document.body.removeChild(waLink);
+    }
+
+    function downloadCalendarReminder() {
+      const preferredDate = document.getElementById('preferredDate').value;
+      const treatment = document.getElementById('treatmentSelect').value;
+      const patientName = document.getElementById('patientName').value.trim() || 'Patient';
+      const note = document.getElementById('patientNote').value.trim();
+
+      if (!preferredDate) {
+        showFormFeedback('Please select a date first to save your calendar reminder.', 'error');
+        document.getElementById('preferredDate').focus();
+        return;
+      }
+
+      const compactDate = preferredDate.replace(/-/g, '');
+      let startHour = '090000';
+      let endHour = '100000';
+
+      if (bookingState.timeWindow.includes('Afternoon')) {
+        startHour = '130000';
+        endHour = '140000';
+      } else if (bookingState.timeWindow.includes('Saturday')) {
+        startHour = '090000';
+        endHour = '100000';
+      }
+
+      const dtStart = `${compactDate}T${startHour}`;
+      const dtEnd = `${compactDate}T${endHour}`;
+      const stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+      const uid = `ikhwezi-${compactDate}-${Date.now()}@ikhwezidental.co.za`;
+
+      const descriptionLines = [
+        `Appointment Request: ${treatment}`,
+        `Patient: ${patientName}`,
+        `Payment Type: ${bookingState.paymentType}`,
+        `Preferred Window: ${bookingState.timeWindow}`,
+        note ? `Notes: ${note}` : '',
+        'Reception: 073 259 6880 / 073 259 6886'
+      ].filter(Boolean).join('\\n');
+
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Ikhwezi Dental Studio//Mall of Mthatha//EN',
+        'CALSCALE:GREGORIAN',
+        'METHOD:PUBLISH',
+        'BEGIN:VEVENT',
+        `UID:${uid}`,
+        `DTSTAMP:${stamp}`,
+        `DTSTART;TZID=Africa/Johannesburg:${dtStart}`,
+        `DTEND;TZID=Africa/Johannesburg:${dtEnd}`,
+        `SUMMARY:Ikhwezi Dental Studio — ${treatment}`,
+        `DESCRIPTION:${descriptionLines}`,
+        'LOCATION:Store #SG5A\\, Mall of Mthatha\\, 33 Errol Spring Ave\\, Mthatha',
+        'STATUS:CONFIRMED',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `ikhwezi-dental-${preferredDate}.ics`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+
+      showFormFeedback(
+        `Calendar reminder saved for <strong>${formatDisplayDate(preferredDate)}</strong> (${bookingState.timeWindow}).`,
+        'success'
+      );
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+  </script>
+</body>
+</html>
